@@ -17,43 +17,43 @@ Caratteristiche: -È un sistema operativo multi-processing (multi-processo, può
 Terminale
 Il segno $ corrisponde al puntatore comandi: sudo= per eseguire comandi da amministratore
 
-chmod= cambia percorso file
+chmod = cambia percorso file
 
-rm= remove/delete
+rm = remove/delete
 
-mkdir=crea cartella
+mkdir = crea cartella
 
 apt install htop
 
-htop= mostra processi in esecuzione
+htop = mostra processi in esecuzione
 
 swap: è un’estensione della memoria RAM
 
-pid= processo in esecuzione
+pid = processo in esecuzione
 
-pwd= percorso cartella lavoro (path word directory)
+pwd = percorso cartella lavoro (path word directory)
 
-ls= lista contenuto della cartella/ specificata
+ls = lista contenuto della cartella/ specificata
 
-ls -l= da più informazioni (drw=cartella,leggi,scrivi)
+ls-l= da più informazioni (drw=cartella,leggi,scrivi)
 
 cd= change directory
 
-echo> stampa su schermo
+echo > stampa su schermo
 
-top= mostra processi attivi
+top = mostra processi attivi
 
-cat= legge ciò che c’è scritto nel file
+cat = legge ciò che c’è scritto nel file
 
-man= manuale
+man = manuale
 
-exit=esce da ruolo
+exit = esce da ruolo
 
-cp=copia
+cp = copia
 
 mv= move
 
-clear=cancella schermo
+clear = cancella schermo
 
 shell script nano= per creare un file sh e editarlo source=per eseguirlo esistono 2 tipi di comandi: -interni(help) -esterni
 
