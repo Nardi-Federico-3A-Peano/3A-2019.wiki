@@ -65,7 +65,7 @@ comando ping "indirizzo IP"
 
 crea un collegamento client(serve ad "ascoltare" quanti client si vogliono collegare) e server per creare una comunicazioni tra 2 pc, una porta
 
-### comando nc -l -p "password"
+### comando nc -l -p "porta"
 
 per fare da porta
 
