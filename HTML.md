@@ -19,9 +19,7 @@ si accede ai documenti tramite il client(browser) Per accedere a questi document
 (paragraph, paragrafo)
 
 # div
-L'elemento HTML Content Division (<div>) è un contenitore generico per contenuti di flusso. Non ha alcun effetto sui contenuti fin quando non viene stilizzato attraverso CSS. In quanto contenitore "puro", l'elemento <div> di suo non rappresenta nulla.
-
-i comandi si danno con <> e si chiamano tag i comandi da inserire dentro
+"div" è un contenitore generico per contenuti di flusso. Non ha alcun effetto sui contenuti fin quando non viene stilizzato attraverso CSS. In quanto contenitore "puro", l'elemento <div> di suo non rappresenta nulla.
 
 # alt
 attributo alternativo, dove specifichiamo dei file, come source dove ci sono diversi tipi per verificare questi file in modo indiretto (che si specifica da quale percorso arriva il file percorso relativo, cioè la sottocartella senza C:/users/ "g) percorso assoluto (dentro src="http://...url
