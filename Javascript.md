@@ -7,9 +7,12 @@
 	< li>Pane</li>
 	< li>Marmellata</li>
 < /ul>
+
+
 < script> //inizio script di javascript per aggiungere prodotto
 function aggiungi(){
 	var ls = document.getElementById('listaSpesa');
+
 	var oggetto= prompt("Inserisci oggetto")
 
 	ls.innerHTML += '< li>' + oggetto + '< /li>'; //aggiunta dei prodotti in lista
